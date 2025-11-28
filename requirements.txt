@@ -4,3 +4,5 @@ numpy
 pandas
 spacy
 pdfminer.six
+scikit-learn
+PyPDF2
